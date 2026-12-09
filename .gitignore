@@ -1,0 +1,16 @@
+# Keep paid full-resolution deliverables, raw renders, and private ZIP packs out of public GitHub repo
+dist/
+deliverables/
+raw/
+keyframes/
+qa_frames/
+posters/
+web/
+covers/
+assets/
+marketplace-kits/
+screenshots/
+*.zip
+*.csv
+whop_live_grid_proof.png
+.DS_Store
