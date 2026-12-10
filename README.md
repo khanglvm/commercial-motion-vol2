@@ -3,6 +3,7 @@
 Four silent 1080x1920 vertical looping product backdrops built for Shopify mobile hero sections, TikTok and Instagram Reels ads, and luxury skincare, perfume, watch, and jewelry storefronts. Every clip holds a locked studio camera on an empty center podium with clean upper space for headlines or pricing overlays.
 
 Live preview: [https://khanglvm.github.io/commercial-motion-vol2/](https://khanglvm.github.io/commercial-motion-vol2/)
+Watch 45s showreel (YouTube): [https://youtu.be/d0YjYp349cc](https://youtu.be/d0YjYp349cc)
 Buy full pack ($29): [https://whop.com/checkout/plan_PpyHRCUQ47i7B/](https://whop.com/checkout/plan_PpyHRCUQ47i7B/)
 Storefront: [https://store.khangle.dev](https://store.khangle.dev) | [https://whop.com/khang-le/](https://whop.com/khang-le/)
 
